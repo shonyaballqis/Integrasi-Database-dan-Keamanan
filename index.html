@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio Shonya</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+</head>
+<body>
+    <header class="main-header"> 
+        <h1>Belajar HTML & CSS</h1>
+        <nav>
+            <ul>
+                <li><a href="#content">Home</a></li>
+                <li><a href="#skills">skill</a></li>
+            </ul>
+        </nav>
+    </header>
+     <main>
+        <section id="content">
+            <h2>Tentang saya</h2>
+            <div class="about-section">
+             <div class="about-text">
+                <h4>Hello World,</h4>
+                <h3 id="demo"></h3>
+                <p>saat ini saya sedang belajar web</p>
+                <p>seorang mahasiswa semester 3 informatika di Universitas Nahdlatul ulama yogyakarta
+                </p>
+                <button onclick="showMessage()">Klik Saya</button>
+            </div>
+
+            <div class="about-image">
+                <img src="Foto2.jpg" alt="ikon-penyambutan" class="hero-img">
+            </div>
+         </div>
+        </section> 
+                <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <div class="skill">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML</h3>
+                    <p>struktur website.</p>
+                </div>
+                <div class="skill">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                    <p>Styling & Layout</p>
+                </div>
+                <div class="skill">
+                    <i class="fab fa-js-square"></i>
+                    <h3>JavaScript</h3>
+                    <p>Interaktifitas</p>
+                </div>
+                <div class="skill">
+                    <i class="fab fa-react"></i>
+                    <h3>React</h3>
+                    <p>UI Framework</p>
+                </div>
+            </div>
+        </section>  
+        </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
+ <!-- Bagian Kontak -->
+    <section class="info">
+        <h2>Kontak Saya</h2>
+        <ul>
+            <li><b>Email:</b> shonyaballqis230@gmail.com</li>
+            <li><b>No. HP:</b> 0808-0808-0808</li>
+            <li><b>Instagram:</b> <a href="https://www.instagram.com/balqi.sh_" target="_blank">@ballqi.sh_</a></li>
+        </ul>
+    </section>
+
+
+<section class="contact">
+        <h2>Hubungi Saya</h2>
+        <form>
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+            <label for="pesan">Pesan:</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+ <!-- Bagian Footer -->
+    <footer>
+        <p>&copy; 2025 Shonya Balqis Fithriyyah | Dibuat dengan ❤ </p>
+    </footer>
+</body>
+</html>
